@@ -6,7 +6,7 @@
 
 A browser based writing editor with local WebGPU inference, document import, and multilingual tone controls.
 
-[Quick start](#quick-start) · [Features](#what-you-can-do) · [Privacy](#privacy) · [Credits](CREDITS.md)
+[Live demo](https://aliyens.github.io/verba/) · [Quick start](#quick-start) · [Features](#what-you-can-do) · [Privacy](#privacy) · [Credits](CREDITS.md)
 
 </div>
 
@@ -69,7 +69,7 @@ npx tsc --noEmit
 npm run build
 ```
 
-Serve the contents of `dist/` over HTTPS. Relative asset paths support deployment under a subdirectory.
+Pushes to `main` run [the GitHub Actions Pages workflow](.github/workflows/pages.yml), which tests, type-checks, builds `dist/`, and deploys it to [aliyens.github.io/verba](https://aliyens.github.io/verba/). Relative asset paths support the repository subpath.
 
 ---
 
