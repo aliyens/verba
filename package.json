@@ -1,0 +1,27 @@
+{
+  "name": "verba",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@mlc-ai/web-llm": "^0.2.89",
+    "@xmldom/xmldom": "^0.9.12",
+    "diff": "^9.0.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.94.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@webgpu/types": "^0.1.74",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

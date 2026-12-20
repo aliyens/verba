@@ -1,0 +1,61 @@
+{
+  "skills": {
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "humanize-skills": {
+      "commit": "a9f9748d067770a5be6f64b3b804f99555193964",
+      "computedHash": "b218fdd4c9ce8e6f8d73d55c17cbbaa104cf59481de5ea4454ec40d71a47204d",
+      "skillPath": "skills/humanize-skills/SKILL.md",
+      "source": "gencharitaci/humanize-skills",
+      "sourceType": "github"
+    },
+    "humanizer": {
+      "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+      "computedHash": "5ecbacbfa039a4549479be8cf2e9c52ad051d6d8b615be862aa706e3d9c5c380",
+      "skillPath": "SKILL.md",
+      "source": "blader/humanizer",
+      "sourceType": "github"
+    },
+    "humanizer-id": {
+      "commit": "a97d2755b0bd03f422d4e1527b925263dec2eb9d",
+      "computedHash": "19fe28298fee4cb4ab55ed4164cc9e3acd321e10862c92196c3dcfaedd4cf9b2",
+      "skillPath": "SKILL.md",
+      "source": "ardha27/humanizer-id",
+      "sourceType": "github"
+    },
+    "humanizer-lint": {
+      "commit": "aa239a905ecc8df349d2e803c35e4642137df264",
+      "computedHash": "7063b5dc83424376851492a1760923a54e62df571d8bf7d8d99b912bf1e500fc",
+      "skillPath": "SKILL.md",
+      "source": "yanstd888/humanizer-lint",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5b2570ca07db182833ba721f0f2c4482370a91a2d4b494050c3388fb8efe6a05",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "vite": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "computedHash": "db9eea82d8bf6ce0f60a4a1d94a626c718df7d97160b5f1d5b150647e0c401b3",
+      "skillPath": "skills/vite/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github"
+    },
+    "humanizer-bahasa-indonesia": {
+      "commit": "43887b856073f753868e281832926b8cc3fc7fe3",
+      "computedHash": "23a6a1be438da30b8d37538b79ab02e74fbbe807f0a7fa87f8424a7530a92e83",
+      "skillPath": "SKILL.md",
+      "source": "onesoira/humanizer-bahasa-indonesia",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
