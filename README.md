@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="public/verba-mark.svg" alt="Verba logo" width="88" height="88" />
+
 # Verba
 
 ### Rewrite locally. Keep your words on your device.
