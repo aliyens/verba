@@ -1,25 +1,53 @@
+<div align="center">
+
 # Verba
 
-A static text editor that rewrites passages locally with WebLLM and WebGPU. Import TXT, Markdown, PDF, DOCX or PPTX, compare edits, and copy or export text and Markdown.
+### Rewrite locally. Keep your words on your device.
 
-## Languages
+A browser based writing editor with local WebGPU inference, document import, and multilingual tone controls.
 
-Auto-detect scores scripts and common words locally across 20 languages, including Bahasa Indonesia. The selector summarizes the document. Each editable passage gets its own language hints, with the document as a fallback for ambiguous text. Choose a language manually for short passages. For Bahasa Indonesia, Casual uses everyday Indonesian with restrained slang. Natural and Concise use direct semi-formal wording, and Academic uses a formal register.
+[Quick start](#quick-start) · [Features](#what-you-can-do) · [Privacy](#privacy) · [Credits](CREDITS.md)
 
-Mixed passages automatically request preservation of intentional language switches. Enable **Keep mixed languages** to request this even when a short phrase falls below the detection threshold. The detector uses heuristics. Model quality varies across languages, so review the output for changes to meaning and terminology.
+</div>
 
-## Run locally
+> **Vibe coded project:** Verba was built with AI assistance and is still experimental. Review generated text carefully. Language quality, factual preservation, and browser compatibility vary by model and device.
 
-Use Node.js 24 or later and npm.
+## See it in action
+
+The first image shows the editor before a run. The second uses a sample Indonesian rewrite to show the input and output layout. Its output is a UI demonstration, not a fresh model run.
+
+| Editor | Indonesian rewrite example |
+| --- | --- |
+| ![Verba editor with local model and tone controls](docs/screenshots/verba-editor.png) | ![Verba showing Indonesian input and a sample humanized result](docs/screenshots/verba-indonesian-example.png) |
+
+## What you can do
+
+- Rewrite text locally with WebLLM and WebGPU. Model weights are downloaded to the browser on first use.
+- Import TXT, Markdown, PDF, DOCX, and PPTX files.
+- Choose Natural, Casual, Concise, or Academic tone.
+- Work across 20 detected languages, with Indonesian register controls and mixed language handling.
+- Review edits, then copy or export the result as plain text or Markdown.
+
+## Quick start
+
+**Requirements:** Node.js 24 or later, npm, and a WebGPU enabled browser. Run through localhost or HTTPS.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open the localhost URL in a WebGPU-enabled browser. The first model load downloads weights and runtime assets from external hosts. Detection, document parsing and generation run on your device. Browser caches can be evicted.
+Open the local URL printed by Vite. Choose a model and confirm its download. Subsequent visits may reuse the browser cache, which the browser can clear at any time.
 
-## Verify and deploy
+## Privacy
+
+Text parsing and inference run in the browser. Verba has no application backend and does not send your writing to an inference API. The first model load fetches model files and runtime assets from their configured hosts. Those downloads are separate from your text.
+
+## Project status
+
+This is a prototype. Small local models can produce awkward wording, miss context, or change meaning. The built in rewriting rules and style checks are not authorship detectors, and no AI detector score can establish who wrote a passage. Please verify names, numbers, claims, and citations before using the output.
+
+## Development checks
 
 ```sh
 node --test tests/*.mjs
@@ -27,8 +55,8 @@ npx tsc --noEmit
 npm run build
 ```
 
-Serve the contents of `dist/` over HTTPS. Vite uses relative asset paths for deployment under a subdirectory. The project skills are development references and stay out of the static build.
+Serve the contents of `dist/` over HTTPS. Relative asset paths support deployment under a subdirectory.
 
 ---
 
-[Credits, model licenses and third-party acknowledgments](CREDITS.md)
+[Third party credits and model licenses](CREDITS.md)

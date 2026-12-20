@@ -1,5 +1,12 @@
 {
   "skills": {
+    "beautify-github-readme": {
+      "commit": "dbd18b6070ccbed50cd4d9d31fc051f6b4641a65",
+      "computedHash": "b663059f6782df14a5d5fb98f23af7a35ec44e831205456121c935de95009267",
+      "skillPath": "skills/beautify-github-readme/SKILL.md",
+      "source": "oil-oil/beautify-github-readme",
+      "sourceType": "github"
+    },
     "frontend-design": {
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
@@ -19,6 +26,13 @@
       "computedHash": "5ecbacbfa039a4549479be8cf2e9c52ad051d6d8b615be862aa706e3d9c5c380",
       "skillPath": "SKILL.md",
       "source": "blader/humanizer",
+      "sourceType": "github"
+    },
+    "humanizer-bahasa-indonesia": {
+      "commit": "43887b856073f753868e281832926b8cc3fc7fe3",
+      "computedHash": "23a6a1be438da30b8d37538b79ab02e74fbbe807f0a7fa87f8424a7530a92e83",
+      "skillPath": "SKILL.md",
+      "source": "onesoira/humanizer-bahasa-indonesia",
       "sourceType": "github"
     },
     "humanizer-id": {
@@ -47,13 +61,6 @@
       "computedHash": "db9eea82d8bf6ce0f60a4a1d94a626c718df7d97160b5f1d5b150647e0c401b3",
       "skillPath": "skills/vite/SKILL.md",
       "source": "antfu/skills",
-      "sourceType": "github"
-    },
-    "humanizer-bahasa-indonesia": {
-      "commit": "43887b856073f753868e281832926b8cc3fc7fe3",
-      "computedHash": "23a6a1be438da30b8d37538b79ab02e74fbbe807f0a7fa87f8424a7530a92e83",
-      "skillPath": "SKILL.md",
-      "source": "onesoira/humanizer-bahasa-indonesia",
       "sourceType": "github"
     }
   },

@@ -161,3 +161,4 @@ The [npm lockfile](package-lock.json) includes platform variants. Only applicabl
 | [tinyglobby](https://www.npmjs.com/package/tinyglobby/v/0.2.17) | 0.2.17 | Indirect | MIT |
 | [tslib](https://www.npmjs.com/package/tslib/v/2.9.1) | 2.9.1 | Indirect | 0BSD |
 | [util-deprecate](https://www.npmjs.com/package/util-deprecate/v/1.0.2) | 1.0.2 | Indirect | MIT |
+| [oil-oil/beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) | README layout and screenshot presentation guidance | [MIT](https://github.com/oil-oil/beautify-github-readme/blob/main/LICENSE) |
