@@ -21,6 +21,7 @@ import {
   MessageCircle,
   Scissors,
   Settings2,
+  CodeXml,
 } from "lucide-react";
 import { diffWords } from "diff";
 import { runtime, models, type Options } from "./runtime";
@@ -164,6 +165,17 @@ function App() {
             <ShieldCheck />
             100% local
           </span>
+          <a
+            className="github-link"
+            href="https://github.com/aliyens/verba"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Verba on GitHub"
+            title="View Verba on GitHub"
+          >
+            <CodeXml />
+            <span>GitHub</span>
+          </a>
           <label className="select">
             <Cpu />
             {models[model]

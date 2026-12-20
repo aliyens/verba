@@ -68,6 +68,37 @@ strong svg {
   height: 29px;
   color: var(--mint);
 }
+.github-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #383b3e;
+  border-radius: 11px;
+  color: #c6c9ce;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.github-link:hover {
+  color: var(--mint);
+  background: #202225;
+}
+.github-link:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+@media (max-width: 760px) {
+  .github-link span {
+    display: none;
+  }
+  .github-link {
+    width: 44px;
+    padding: 0;
+  }
+}
 .privacy {
   color: var(--mint);
   font-size: 13px;
